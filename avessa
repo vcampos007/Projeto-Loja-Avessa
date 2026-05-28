@@ -1,0 +1,47 @@
+# 1. O MODELO DA ROUPA (Como a variável armazena o produto)
+
+roupa_1 = {
+    "nome": "Camiseta Oversized Streetwear",
+    "preco": 89.90,
+    "tamanhos_disponiveis": ["P", "M", "G"],
+    "estoque": 10
+}
+#ainda vou mexer na config pra ele alterar qual item vai escolher lá embaixo
+roupa_2 = {
+    "nome": "Jorts Streetwear preto",
+    "preco": 89.90,
+    "tamanhos_disponiveis": ["P", "G", "GG"],
+    "estoque": 5
+}
+
+# 2. COMO SERIA PARA SELECIONAR E COMPRAR (A Lógica)
+print("--- BEM-VINDO À LOJA DE ROUPAS ---")
+print(f"Produto disponível: {roupa_1['nome']} - R$ {roupa_1['preco']:.2f}")
+print(f"Tamanhos em estoque: {roupa_1['tamanhos_disponiveis']}")
+print(f"Produto disponível: {roupa_2['nome']} - R$ {roupa_2['preco']:.2f}")
+print(f"Tamanhos em estoque: {roupa_2['tamanhos_disponiveis']}")
+
+print("-" * 30)
+
+
+
+
+# O usuário seleciona o tamanho que quer
+tamanho_escolhido = input("Digite o tamanho que deseja (P/M/G): ").upper() # .upper() força a letra a ficar maiúscula
+
+# VEJA A MÁGICA DO IF/ELSE PARA SELECIONAR:
+# 1ª Validação: O tamanho digitado existe na nossa lista de tamanhos disponíveis?
+if tamanho_escolhido in roupa_1["tamanhos_disponiveis"]:
+    
+    # 2ª Validação: Temos peças no estoque geral desse produto?
+    if roupa_1["estoque"] > 0:
+        print(f"\n[SUCESSO] Você selecionou: {roupa_1['nome']} (Tamanho {tamanho_escolhido}).")
+        
+        # Diminui 1 unidade do estoque daquela roupa
+        roupa_1["estoque"] -= 1
+        print("Produto adicionado ao seu carrinho!")
+    else:
+        print("\n[ERRO] Desculpe, esse produto esgotou no momento.")
+        
+else:
+    print(f"\n[ERRO] Não fabricamos o tamanho '{tamanho_escolhido}' para este modelo.")

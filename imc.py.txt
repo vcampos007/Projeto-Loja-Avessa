@@ -1,0 +1,18 @@
+nome=input("Digite seu nome aí viado ")
+peso=float(input("Digite seu peso "))
+altura=float(input("Digite sua altura em metros "))
+
+imc = peso / (altura ** 2)
+print(nome + ' seu imc é ' + str(imc))
+
+
+if imc < 18.5:
+ print("Você está abaixo do peso")
+
+elif imc <25:
+ print("Você está com o peso normal")
+
+else:
+ print("Você está acima do peso")
+
+

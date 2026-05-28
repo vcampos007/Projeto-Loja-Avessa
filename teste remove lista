@@ -1,0 +1,5 @@
+compras = ["Arroz","Feijão","Leite","Macarrão"]
+compras.remove ("Feijão")
+
+print("Lista de Compras:")
+print(compras)

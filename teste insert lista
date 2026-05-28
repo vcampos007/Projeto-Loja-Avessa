@@ -1,0 +1,8 @@
+compras = ["Arroz","Feijão","Leite","Macarrão"]
+
+compras.insert(4,"Chocolate")
+
+print("Lista de compras:")
+print(compras)
+
+#foi adicionado o chocolate na posicao 4.

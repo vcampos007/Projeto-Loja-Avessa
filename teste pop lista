@@ -1,0 +1,17 @@
+compras = ["Arroz","Feijão","Leite","Macarrão"]
+
+compras.pop()
+
+print("Lista de compras:")
+print(compras)
+
+#saiu o último pois sem especificado o índice, ele retira o útlimo = se especificar o indice sai qm representa esse indice
+
+compras = ["Arroz","Feijão","Leite","Macarrão"]
+
+compras.pop(2)
+
+print("Lista de compras:")
+print(compras)
+
+#no seg exemplo saiu o leite pois seu indice é 2.

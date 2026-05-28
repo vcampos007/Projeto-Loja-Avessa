@@ -1,0 +1,9 @@
+compras = []
+
+compras.append("ARROZ")
+compras.append("Feijão")
+
+print("Lista de compras:")
+print(compras)
+
+#foi add ambos, e o arroz em primeiro
